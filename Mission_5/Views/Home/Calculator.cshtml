@@ -1,0 +1,47 @@
+﻿@{
+    ViewData["Title"] = "Calculator";
+}
+<div class="text-center mb-5">
+    <h1 class="display-4">Gaming Tutoring Calculator</h1>
+    <p class="lead">Find out how much it costs to level up your skills with Cole!</p>
+</div>
+
+<div class="row justify-content-center">
+    <div class="col-md-6">
+        <div class="card shadow">
+            <div class="card-body p-4">
+
+                <div class="mb-4">
+                    <label for="hours" class="form-label fw-bold">How many hours do you need?</label>
+                    <input type="number" class="form-control" id="hours" placeholder="Enter number of hours" min="1" />
+                    <div id="error-message" class="text-danger mt-2" style="display: none;">
+                        Please enter a positive number.
+                    </div>
+                </div>
+
+                <div class="mb-4">
+                    <label for="rate" class="form-label fw-bold">Hourly Rate</label>
+                    <input type="text" class="form-control" id="rate" value="$25.00" readonly />
+                </div>
+
+                <div class="mb-4">
+                    <button id="calculate-btn" class="btn btn-primary w-100 py-2">Calculate Total</button>
+                </div>
+
+                <div class="mb-2">
+                    <label for="total" class="form-label fw-bold">Total Cost</label>
+                    <input type="text" class="form-control form-control-lg text-center fw-bold" id="total" readonly placeholder="$0.00" />
+                </div>
+
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="text-center mt-5">
+    <p>
+        Ready to get started?
+        <a asp-controller="Home" asp-action="Index" class="fw-bold text-decoration-none">Return to Home</a>
+        to learn more about what we offer!
+    </p>
+</div>
